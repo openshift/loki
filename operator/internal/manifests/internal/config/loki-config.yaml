@@ -102,7 +102,7 @@ compactor:
 {{- if .Retention.Enabled }}
 {{- with .Retention }}
   retention_enabled: true
-  retention_delete_delay: 4h
+  retention_delete_delay: 2h
   retention_delete_worker_count: {{.DeleteWorkerCount}}
 {{- end }}
   delete_request_store: {{.ObjectStorage.SharedStore}}
